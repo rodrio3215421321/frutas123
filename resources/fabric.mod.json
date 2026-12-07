@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "onepiece_fruits",
+  "version": "${version}",
+  "name": "One Piece Devil Fruits",
+  "description": "Adds 5 One Piece Devil Fruits with abilities",
+  "authors": ["Mod Developer"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.onepiece.fruits.OnePieceFruitsMod"],
+    "client": ["com.onepiece.fruits.client.OnePieceFruitsClientMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

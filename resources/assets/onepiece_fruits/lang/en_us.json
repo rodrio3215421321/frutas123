@@ -1,0 +1,15 @@
+{
+  "item.onepiece_fruits.gomu_gomu_fruit": "Gomu Gomu no Mi",
+  "item.onepiece_fruits.mera_mera_fruit": "Mera Mera no Mi",
+  "item.onepiece_fruits.goro_goro_fruit": "Goro Goro no Mi",
+  "item.onepiece_fruits.hie_hie_fruit": "Hie Hie no Mi",
+  "item.onepiece_fruits.yami_yami_fruit": "Yami Yami no Mi",
+  "item.onepiece_fruits.devil_fruit_essence": "Devil Fruit Essence",
+  "entity.onepiece_fruits.fruit_projectile": "Devil Fruit Projectile",
+  "key.onepiece_fruits.ability_menu": "List abilities",
+  "key.onepiece_fruits.primary_ability": "Use selected ability",
+  "key.onepiece_fruits.secondary_ability": "Cycle ability",
+  "key.onepiece_fruits.ultimate_ability": "Use ultimate",
+  "key.onepiece_fruits.toggle_form": "Toggle strongest form",
+  "category.onepiece_fruits.abilities": "One Piece Devil Fruits"
+}
